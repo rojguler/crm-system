@@ -1,0 +1,25 @@
+{
+  "name": "crm-system",
+  "version": "1.0.0",
+  "description": "Full-stack CRM web application with Node.js, Express, React, and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "start": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "crm",
+    "nodejs",
+    "express",
+    "react",
+    "mysql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "react-chartjs-2": "^5.3.0"
+  }
+}
