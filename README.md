@@ -25,6 +25,39 @@ Modern, production-ready Customer Relationship Management (CRM) platform with au
 - **Developer Experience**
   - Modular architecture, clean services layer, responsive UI, ESLint
 
+## 📸 Screenshots
+
+### Authentication
+![Sign In](screenshots/crmsignin.png)
+*Login Page - Secure JWT authentication*
+
+![Create Account](screenshots/crmcreateaccount.png)
+*Registration Page - User signup with role selection*
+
+### Dashboard
+![Homepage](screenshots/crmhomepage.png)
+*Main Dashboard - Overview and statistics*
+
+![Basic Dashboard](screenshots/crmsalesbasicpage.png)
+*Basic Dashboard - Key performance indicators*
+
+![Advanced Dashboard](screenshots/crmadvancedpage.png)
+*Advanced Dashboard - Analytics with Chart.js visualizations*
+
+### Client Management
+![Clients Page](screenshots/crmclientspage.png)
+*Clients List - Manage customer directory*
+
+![Add New Client](screenshots/crmaddnewclients.png)
+*Add Client Form - Create new customer records*
+
+### Opportunity Management
+![Opportunities Page](screenshots/crmopportunitypage.png)
+*Opportunities List - Track sales pipeline*
+
+![Add New Opportunity](screenshots/crmaddnewopportunity.png)
+*Add Opportunity Form - Create new sales opportunities*
+
 ## 🛠️ Tech Stack
 
 ### Backend
@@ -56,7 +89,7 @@ Modern, production-ready Customer Relationship Management (CRM) platform with au
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/<your-username>/crm-system.git
+git clone https://github.com/rojguler/crm-system.git
 cd crm-system
 
 # Install backend & frontend deps
