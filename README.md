@@ -28,34 +28,34 @@ Modern, production-ready Customer Relationship Management (CRM) platform with au
 ## 📸 Screenshots
 
 ### Authentication
-![Sign In](screenshots/crmsignin.png)
+![Sign In](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmsignin.png)
 *Login Page - Secure JWT authentication*
 
-![Create Account](screenshots/crmcreateaccount.png)
+![Create Account](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmcreateaccount.png)
 *Registration Page - User signup with role selection*
 
 ### Dashboard
-![Homepage](screenshots/crmhomepage.png)
+![Homepage](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmhomepage.png)
 *Main Dashboard - Overview and statistics*
 
-![Basic Dashboard](screenshots/crmsalesbasicpage.png)
+![Basic Dashboard](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmsalesbasicpage.png)
 *Basic Dashboard - Key performance indicators*
 
-![Advanced Dashboard](screenshots/crmadvancedpage.png)
+![Advanced Dashboard](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmadvancedpage.png)
 *Advanced Dashboard - Analytics with Chart.js visualizations*
 
 ### Client Management
-![Clients Page](screenshots/crmclientspage.png)
+![Clients Page](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmclientspage.png)
 *Clients List - Manage customer directory*
 
-![Add New Client](screenshots/crmaddnewclients.png)
+![Add New Client](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmaddnewclients.png)
 *Add Client Form - Create new customer records*
 
 ### Opportunity Management
-![Opportunities Page](screenshots/crmopportunitypage.png)
+![Opportunities Page](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmopportunitypage.png)
 *Opportunities List - Track sales pipeline*
 
-![Add New Opportunity](screenshots/crmaddnewopportunity.png)
+![Add New Opportunity](https://raw.githubusercontent.com/rojguler/crm-system/main/screenshots/crmaddnewopportunity.png)
 *Add Opportunity Form - Create new sales opportunities*
 
 ## 🛠️ Tech Stack
