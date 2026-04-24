@@ -2,24 +2,32 @@
   "name": "crm-system",
   "version": "1.0.0",
   "description": "Full-stack CRM web application with Node.js, Express, React, and MySQL",
-  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
-    "dev": "cd backend && npm run dev",
-    "start": "cd frontend && npm start",
-    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "build": "cd frontend && npm run build"
+    "install-all": "npm install && npm install --workspace=frontend && npm install --workspace=backend",
+    "backend": "npm run dev --workspace=backend",
+    "frontend": "npm start --workspace=frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start": "concurrently \"npm start --workspace=backend\" \"npm start --workspace=frontend\"",
+    "test": "npm test --workspace=frontend",
+    "test:ci": "npm run test:ci --workspace=frontend",
+    "build": "npm run build --workspace=frontend"
   },
   "keywords": [
     "crm",
     "nodejs",
     "express",
     "react",
-    "mysql"
+    "mysql",
+    "fullstack"
   ],
   "author": "",
   "license": "MIT",
-  "dependencies": {
-    "chart.js": "^4.5.1",
-    "react-chartjs-2": "^5.3.0"
+  "devDependencies": {
+    "concurrently": "^8.2.2"
   }
 }

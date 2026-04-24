@@ -92,9 +92,8 @@ Modern, production-ready Customer Relationship Management (CRM) platform with au
 git clone https://github.com/rojguler/crm-system.git
 cd crm-system
 
-# Install backend & frontend deps
-cd backend && npm install && cd ..
-cd frontend && npm install && cd ..
+# Install all dependencies (root, backend, frontend)
+npm install
 ```
 
 ### 2. Configure Environment
@@ -110,7 +109,6 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_mysql_password
 DB_NAME=crm_system
-
 ```
 
 > 💡 **Default Admin Credentials (auto-seeded):**
@@ -119,51 +117,35 @@ DB_NAME=crm_system
 
 ### 3. Start Services
 
-```bash
-# Terminal 1 - Backend (from /backend)
-node server.js
+You can now start both the backend and frontend with a single command from the root directory:
 
-# Terminal 2 - Frontend (from /frontend)
-npm start
+```bash
+npm run dev
 ```
 
-Frontend: http://localhost:3000  
-Backend API: http://localhost:5000/api
+- **Frontend**: http://localhost:3000
+- **Backend API**: http://localhost:5000/api
 
 ## 📁 Project Structure
 
-```
+```text
 crm-system/
-├── backend/
-│   ├── config/
-│   │   └── database.js          # Database configuration
-│   ├── routes/
-│   │   └── clients.js           # Client API routes
-│   ├── .env                     # Environment variables
-│   ├── package.json
-│   └── server.js                # Main server file
-├── frontend/
-│   ├── public/
-│   │   └── index.html
+├── backend/             # Node.js Express API
+│   ├── config/          # Database & app config
+│   ├── middleware/      # Auth & validation middlewares
+│   ├── routes/          # API endpoints
+│   ├── services/        # Business logic
+│   └── server.js        # Entry point
+├── frontend/            # React Client
+│   ├── public/          # Static assets
 │   ├── src/
-│   │   ├── components/
-│   │   │   ├── ClientForm.js
-│   │   │   ├── ClientTable.js
-│   │   │   ├── Dashboard.js
-│   │   │   ├── AdvancedDashboard.js
-│   │   │   ├── OpportunityForm/Table.js
-│   │   │   └── Auth components
-│   │   ├── services/
-│   │   │   ├── authService.js
-│   │   │   ├── clientService.js
-│   │   │   ├── dashboardService.js
-│   │   │   └── opportunity/activity services
-│   │   ├── App.js
-│   │   ├── index.js
-│   │   ├── index.css
-│   │   └── setupTests.js
+│   │   ├── components/  # UI Components
+│   │   ├── services/    # API integration
+│   │   └── App.js       # Main application
 │   └── package.json
-├── package.json                 # Root package.json
+├── .github/             # GitHub Actions (CI/CD)
+├── screenshots/         # Documentation images
+├── package.json         # Root configuration (Workspaces)
 └── README.md
 ```
 
@@ -211,9 +193,11 @@ Base URL: `http://localhost:5000/api`
 ## 🧪 Testing
 
 ```bash
-cd frontend
-npm test              # watch mode
-npm run test:coverage # coverage summary
+# Run frontend tests from root
+npm test
+
+# Run tests in CI mode (non-interactive)
+npm run test:ci
 ```
 
 - React Testing Library for components (Login, Dashboard)
